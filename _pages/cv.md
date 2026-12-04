@@ -45,7 +45,7 @@ Preprints and Manuscripts
 
 Presentations
 ======
-* *ComposeCFM: Composable Conditional Flow Matching for Imaging Harmonization*. ARISE 2026–2027 Finalist Webinar, American Statistical Association (online), 12/2026.
+* *ComposeCFM: Composable Conditional Flow Matching for Imaging Harmonization*. ARISE 2026–2027 Finalist Webinar, American Statistical Association (online), 12/2026. [[Slides]](/files/ComposeCFM_ARISE_2026.pdf)
 * *ComposeCFM: Composable Conditional Flow Matching for Imaging Harmonization*. Invited talk, Division of Clinical Trials and Biostatistics, Mayo Clinic, Rochester, MN, 08/2026.
 * *ComposeCFM: Composable Conditional Flow Matching for Imaging Harmonization*. Invited talk, Division of Clinical Trials and Biostatistics, Mayo Clinic, Rochester, MN, 07/2026.
 
