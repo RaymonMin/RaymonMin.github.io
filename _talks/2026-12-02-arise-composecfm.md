@@ -9,4 +9,4 @@ location: "Online"
 slidesurl: "/files/ComposeCFM_ARISE_2026.pdf"
 ---
 
-ComposeCFM harmonizes multi-site brain MRI markers by composing conditional flow maps for site, scanner and software effects. Joint work with Tianxi Li, Mingzhao Hu (Mayo Clinic) and Xiaotong Shen. This work was selected as one of 15 finalists of ARISE 2026–2027. About the ARISE series: [Amstat News](https://magazine.amstat.org/blog/2026/06/01/sdsa/). [Slides (PDF)](/files/ComposeCFM_ARISE_2026.pdf)
+ComposeCFM harmonizes multi-site brain MRI markers by composing conditional flow maps for site, scanner and software effects. Joint work with Mingzhao Hu, Xiaotong Shen, Tianxi Li, Prashanthi Vemuri, Clifford Jack Jr, and Heather Wiste. This work was selected as one of 15 finalists of ARISE 2026–2027. About the ARISE series: [Amstat News](https://magazine.amstat.org/blog/2026/06/01/sdsa/). [Slides (PDF)](/files/ComposeCFM_ARISE_2026.pdf)
