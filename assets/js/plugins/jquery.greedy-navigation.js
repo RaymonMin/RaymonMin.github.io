@@ -16,14 +16,17 @@ function updateNav() {
 
   var availableSpace = $btn.hasClass('hidden') ? $nav.width() : $nav.width() - $btn.width() - 30;
 
-  // The visible list is overflowing the nav
-  if($vlinks.width() > availableSpace) {
+  // Items that may move to the dropdown (the site title always stays)
+  var $movable = $vlinks.children('*:not(.masthead__menu-item--lg)');
+
+  // The visible list is overflowing the nav and something can still move
+  if($vlinks.width() > availableSpace && $movable.length) {
 
     // Record the width of the list
     breaks.push($vlinks.width());
 
     // Move item to the hidden list
-    $vlinks.children('*:not(.masthead__menu-item--lg)').last().prependTo($hlinks);
+    $movable.last().prependTo($hlinks);
 
     // Show the dropdown btn
     if($btn.hasClass('hidden')) {
@@ -51,8 +54,10 @@ function updateNav() {
   // Keep counter updated
   $btn.attr("count", breaks.length);
 
-  // Recur if the visible list is still overflowing the nav
-  if($vlinks.width() > availableSpace) {
+  // Recur if the visible list is still overflowing the nav. Stop once only the
+  // title is left: on a narrow phone the title alone can be wider than the space,
+  // and recurring then never ends (stack overflow stops every later script).
+  if($vlinks.width() > availableSpace && $vlinks.children('*:not(.masthead__menu-item--lg)').length) {
     updateNav();
   }
 
