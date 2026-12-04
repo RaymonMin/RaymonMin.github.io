@@ -6,9 +6,11 @@ excerpt: 'A budget-aware router that, for each query and its monetary budget, de
 date: 2026-11-25
 venue: 'arXiv preprint arXiv:2611.34327'
 paperurl: 'https://arxiv.org/abs/2611.34327'
-citation: 'Yue Xu, Leikun Yin, <b>Ruiming Min</b>, Yufeng Lai, Justin Andrew Johnson, Sitao Luan and Xiaotong Shen. (2026). &quot;MeterRouter: Budget-Aware Dynamic Routing for Multi-Agent Systems.&quot; <i>arXiv preprint arXiv:2611.34327</i>.'
+citation: 'Yue Xu<sup>†</sup>, Leikun Yin<sup>†</sup>, <b>Ruiming Min</b><sup>†</sup>, Yufeng Lai, Justin Andrew Johnson, Sitao Luan and Xiaotong Shen. (2026). &quot;MeterRouter: Budget-Aware Dynamic Routing for Multi-Agent Systems.&quot; <i>arXiv preprint arXiv:2611.34327</i>.'
 ---
 
 Multi-agent systems built on large language models are accurate but expensive, because every agent and every message costs tokens. MeterRouter treats the per-query budget as an explicit constraint: it builds the collaboration graph step by step, choosing each agent's role, LLM, incoming connections and when to stop. The router is first trained to imitate successful execution graphs and then refined with a GRPO-style reward that favors correct answers and penalizes spending and budget overruns.
+
+<sup>†</sup> Equal contribution (co-first authors).
 
 [arXiv:2611.34327](https://arxiv.org/abs/2611.34327)
