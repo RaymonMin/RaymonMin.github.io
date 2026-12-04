@@ -34,8 +34,9 @@ Research Experience
   * Combined a private debiased LASSO with a bootstrap that requires no additional privacy budget.
   * Proved the asymptotic validity and privacy guarantee of the procedure.
 
-Manuscripts
+Preprints and Manuscripts
 ======
+* Yue Xu, Leikun Yin, **Ruiming Min**, Yufeng Lai, Justin Andrew Johnson, Sitao Luan and Xiaotong Shen. MeterRouter: budget-aware dynamic routing for multi-agent systems. *arXiv preprint* [arXiv:2611.34327](https://arxiv.org/abs/2611.34327), 2026.
 * **Ruiming Min** and Xiaotong Shen\*. Optimal disclosure power: calibrating synthetic data releases to membership inference. *In preparation.*
 * **Ruiming Min**, Tianxi Li, Mingzhao Hu\* and Xiaotong Shen\*. ComposeCFM: composable conditional flow matching for imaging harmonization and subject-specific acquisition counterfactuals. *To be submitted.*
 * **Ruiming Min**, Xiaowen Fu, Xinzhou Guo\* and Jiarui Zhang\*. Differentially private bootstrap inference on extrema parameters in high dimensions. *In preparation.*
