@@ -21,7 +21,7 @@ repository               : "RaymonMin/RaymonMin.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "me.jpg?v=20260424"
+  avatar           : "avatar.jpg?v=20261204"
   name             : "Ruiming (Raymon) Min"
   pronouns         : "he/him"  
   bio              : "Ph.D. student in Statistics at the University of Minnesota, Twin Cities."
