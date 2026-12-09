@@ -1,0 +1,16 @@
+---
+title: "Privacy and Release Size in Synthetic Data: Optimal Disclosure Power"
+collection: publications
+permalink: /publication/2026-12-09-optimal-disclosure-power
+excerpt: 'A privacy criterion for synthetic data releases that caps optimal disclosure power, the highest probability of detecting membership from the release alone, and an estimate of the largest release that meets it.'
+date: 2026-12-09
+venue: 'arXiv preprint (submitted)'
+paperurl: '/files/Privacy_and_Release_Size_Min_Shen_2026.pdf'
+citation: '<b>Ruiming Min</b> and Xiaotong Shen<sup>*</sup>. (2026). &quot;Privacy and Release Size in Synthetic Data: Optimal Disclosure Power.&quot; <i>arXiv preprint</i>.'
+---
+
+Modern AI generators can share synthetic versions of sensitive datasets without exposing real records. Yet, publishing more synthetic data makes it easier for attackers to tell whether a specific record was in the training set. Existing defenses like differential privacy typically respond by injecting more noise during training, degrading data quality without revealing whether a smaller, cleaner release would already be safe. We introduce a new privacy criterion for synthetic data releases and estimate the largest release that satisfies it. The criterion caps optimal disclosure power, the highest probability of detecting membership from the release alone at a fixed false-positive limit. For noisy stochastic gradient descent, we estimate release capacity, the largest size meeting this cap across specified replacements. Under regularity and scaling conditions, power at that size, treated as fixed, is bounded by the cap plus a vanishing error. Capacity grows quadratically with training sample size if effective training time stays bounded and replacing one record substantially changes training gradients. At matched estimated caps, sizing gave higher mean performance on two of three benchmarks. Classifiers trained on equal-sized synthetic releases averaged 74.3% accuracy on real MNIST versus 56.6% with more noise during generator training.
+
+<sup>*</sup> Corresponding author.
+
+[PDF](/files/Privacy_and_Release_Size_Min_Shen_2026.pdf)

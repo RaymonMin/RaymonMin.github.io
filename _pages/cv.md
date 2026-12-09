@@ -19,10 +19,10 @@ Education
 
 Research Experience
 ======
-* **Optimal Disclosure Power: Calibrating Synthetic Data Releases to Membership Inference** (Advised by Prof. [Xiaotong T. Shen](http://users.stat.umn.edu/~xshen/), University of Minnesota, 10/2025-Present)
+* **Privacy and Release Size in Synthetic Data: Optimal Disclosure Power** (Advised by Prof. [Xiaotong T. Shen](http://users.stat.umn.edu/~xshen/), University of Minnesota, 10/2025-Present)
   * Defined optimal disclosure power to measure how membership-inference risk grows with release size.
-  * Derived release-size rules for noisy SGD and general generators with finite-sample and asymptotic guarantees.
-  * Achieved higher utility than DP-only baselines at the same privacy level on MNIST, Adult and simulated data.
+  * Estimated release capacity for noisy SGD generators, with power at that size bounded by the cap plus a vanishing error.
+  * At matched privacy levels, sized releases gave higher mean utility than added training noise on two of three benchmarks.
 
 * **ComposeCFM: Composable Conditional Flow Matching for Imaging Harmonization and Subject-Specific Acquisition Counterfactuals** (Advised by Dr. Mingzhao Hu, Mayo Clinic, and Prof. [Xiaotong T. Shen](http://users.stat.umn.edu/~xshen/), 05/2026-Present)
   * Developed a conditional flow-matching method that removes scanner effects from brain MRI markers.
@@ -37,7 +37,7 @@ Research Experience
 Preprints and Manuscripts
 ======
 * Yue Xu<sup>†</sup>, Leikun Yin<sup>†</sup>, **Ruiming Min**<sup>†</sup>, Yufeng Lai, Justin Andrew Johnson, Sitao Luan and Xiaotong Shen. MeterRouter: budget-aware dynamic routing for multi-agent systems. *arXiv preprint* [arXiv:2611.34327](https://arxiv.org/abs/2611.34327), 2026.
-* **Ruiming Min** and Xiaotong Shen\*. Optimal disclosure power: calibrating synthetic data releases to membership inference. *In preparation.*
+* **Ruiming Min** and Xiaotong Shen\*. Privacy and release size in synthetic data: optimal disclosure power. *arXiv preprint*, 2026. [PDF](/files/Privacy_and_Release_Size_Min_Shen_2026.pdf)
 * **Ruiming Min**, Tianxi Li, Mingzhao Hu\* and Xiaotong Shen\*. ComposeCFM: composable conditional flow matching for imaging harmonization and subject-specific acquisition counterfactuals. *To be submitted.*
 * **Ruiming Min**, Xiaowen Fu, Xinzhou Guo\* and Jiarui Zhang\*. Differentially private bootstrap inference on extrema parameters in high dimensions. *In preparation.*
 
