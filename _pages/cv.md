@@ -17,23 +17,6 @@ Education
   * First Class Honor
 * Exchange student, University of Illinois at Urbana-Champaign (UIUC), 08/2023-12/2023
 
-Research Experience
-======
-* **Privacy and Release Size in Synthetic Data: Optimal Disclosure Power** (Advised by Prof. [Xiaotong T. Shen](http://users.stat.umn.edu/~xshen/), University of Minnesota, 10/2025-Present)
-  * Defined optimal disclosure power to measure how membership-inference risk grows with release size.
-  * Estimated release capacity for noisy SGD generators, with power at that size bounded by the cap plus a vanishing error.
-  * At matched privacy levels, sized releases gave higher mean utility than added training noise on two of three benchmarks.
-
-* **ComposeCFM: Composable Conditional Flow Matching for Imaging Harmonization and Subject-Specific Acquisition Counterfactuals** (Advised by Dr. Mingzhao Hu, Mayo Clinic, and Prof. [Xiaotong T. Shen](http://users.stat.umn.edu/~xshen/), 05/2026-Present)
-  * Developed a conditional flow-matching method that removes scanner effects from brain MRI markers.
-  * Outperformed ComBat in 110 of 120 simulation settings and in most comparisons on a synthetic aging cohort.
-  * Selected as one of 15 finalists of ASA ARISE 2026–2027.
-
-* **Differentially Private Bootstrap Inference on Extrema Parameters in High Dimensions** (Advised by Prof. [Xinzhou GUO](https://www.math.hkust.edu.hk/people/faculty/profile/xinzhoug/), HKUST, 09/2024-Present)
-  * Proposed a DP inference method for the largest coefficient of a high-dimensional sparse linear model.
-  * Combined a private debiased LASSO with a bootstrap that requires no additional privacy budget.
-  * Proved the asymptotic validity and privacy guarantee of the procedure.
-
 Preprints and Manuscripts
 ======
 * Yue Xu<sup>†</sup>, Leikun Yin<sup>†</sup>, **Ruiming Min**<sup>†</sup>, Yufeng Lai, Justin Andrew Johnson, Sitao Luan and Xiaotong Shen. MeterRouter: budget-aware dynamic routing for multi-agent systems. *arXiv preprint* [arXiv:2611.34327](https://arxiv.org/abs/2611.34327), 2026.
@@ -59,7 +42,7 @@ Honors and Awards
 Internship Experience
 ======
 * Department of Quantitative Health Sciences, Mayo Clinic (Biostatistics Intern, Division of Clinical Trials and Biostatistics, Rochester, MN, 05/2026-09/2026)
-  * Developed ComposeCFM for harmonizing multi-site neuroimaging markers (see Research Experience).
+  * Developed ComposeCFM for harmonizing multi-site neuroimaging markers (see Preprints and Manuscripts).
   * Delivered a reproducible Python pipeline and a technical report on the method and results.
 * Computer Department, Investment Research Center, Essence Securities Co., Ltd. (Assistant Analyst, Shanghai / Online, 06/2023-09/2023)
   * Conducted equity research and statistical modeling of technology-sector companies and wrote research reports.
