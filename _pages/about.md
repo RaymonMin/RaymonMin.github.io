@@ -20,4 +20,4 @@ During my undergraduate studies, I collaborated with Professor [Xinzhou GUO](htt
 
 What's More
 ------
-You can view my [CV](https://ruimingmin.com/cv/) online or download a PDF version from [this link](https://hkustconnect-my.sharepoint.com/:b:/g/personal/rmin_connect_ust_hk/EaZlOe2y-e9DqG3lPL4HoKEBygz-qzYCixoqoh367-cThg?e=7zo0l8). I also run the [“HKUST Notes Collection Center”](https://sites.google.com/view/hkustsharing), a student-led site for sharing self-written lecture notes. If you are interested, please feel free to [connect with us](mailto:hkustsharing@gmail.com).
+You can view my [CV](https://ruimingmin.com/cv/) online or download a PDF version from [this link](/files/Ruiming_Min_CV.pdf). I also run the [“HKUST Notes Collection Center”](https://sites.google.com/view/hkustsharing), a student-led site for sharing self-written lecture notes. If you are interested, please feel free to [connect with us](mailto:hkustsharing@gmail.com).
