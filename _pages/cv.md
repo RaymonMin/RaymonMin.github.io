@@ -9,6 +9,8 @@ redirect_from:
 
 {% include base_path %}
 
+[Download CV (PDF)](/files/Ruiming_Min_CV.pdf)
+
 Education
 ======
 * Ph.D. student in Statistics, University of Minnesota, Twin Cities, 09/2025-Present
