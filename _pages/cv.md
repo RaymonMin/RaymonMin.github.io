@@ -22,7 +22,7 @@ Education
 Preprints and Manuscripts
 ======
 * Yue Xu<sup>†</sup>, Leikun Yin<sup>†</sup>, **Ruiming Min**<sup>†</sup>, Yufeng Lai, Justin Andrew Johnson, Sitao Luan and Xiaotong Shen. MeterRouter: budget-aware dynamic routing for multi-agent systems. *arXiv preprint* [arXiv:2611.34327](https://arxiv.org/abs/2611.34327), 2026.
-* **Ruiming Min** and Xiaotong Shen\*. Privacy and release size in synthetic data: optimal disclosure power. *arXiv preprint*, 2026. [PDF](/files/Privacy_and_Release_Size_Min_Shen_2026.pdf)
+* **Ruiming Min** and Xiaotong Shen\*. Privacy and release size in synthetic data: optimal disclosure power. *arXiv preprint* [arXiv:2612.18601](https://arxiv.org/abs/2612.18601), 2026.
 * **Ruiming Min**, Tianxi Li, Mingzhao Hu\* and Xiaotong Shen\*. ComposeCFM: composable conditional flow matching for imaging harmonization and subject-specific acquisition counterfactuals. *To be submitted.*
 * **Ruiming Min**, Xiaowen Fu, Xinzhou Guo\* and Jiarui Zhang\*. Differentially private bootstrap inference on extrema parameters in high dimensions. *In preparation.*
 
