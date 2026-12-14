@@ -5,6 +5,7 @@ permalink: /publication/2026-12-09-optimal-disclosure-power
 excerpt: 'A privacy criterion for synthetic data releases that caps optimal disclosure power, the highest probability of detecting membership from the release alone, and an estimate of the largest release that meets it.'
 date: 2026-12-09
 venue: 'arXiv preprint arXiv:2612.18601'
+status: 'Submitted'
 paperurl: 'https://arxiv.org/abs/2612.18601'
 citation: '<b>Ruiming Min</b> and Xiaotong Shen<sup>*</sup>. (2026). &quot;Privacy and Release Size in Synthetic Data: Optimal Disclosure Power.&quot; <i>arXiv preprint arXiv:2612.18601</i>.'
 ---
